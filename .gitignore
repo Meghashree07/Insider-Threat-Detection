@@ -1,0 +1,36 @@
+# ---------- Python (backend) ----------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# ---------- Node / React (frontend) ----------
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+
+# ---------- Secrets and local settings ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Generated data and databases (too big / regenerated) ----------
+# The raw CERT r4.2 logs (about 16 GB) are never committed.
+backend/data/cert/app.db
+backend/data/cert/cert_features.csv
+backend/data/cert/detection_results_cache.csv
+*.sqlite
+*.db
+# Keep the small sample so the project can run without CERT
+!backend/data/cert/sample_logs.csv
+
+# ---------- Editor / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
